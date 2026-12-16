@@ -1,5 +1,7 @@
 # Escape from Alegity · Побег от Алегити
 
+**Play: https://kt1o.github.io/escape-from-alegity/**
+
 A first-person browser horror game in the style of the Backrooms. You run through procedurally generated mazes while Alegity — a chaser modeled on me — hunts you down. One HTML file, no engine, no install.
 
 **[Русская версия ниже ↓](#побег-от-алегити)**
@@ -22,7 +24,7 @@ A first-person browser horror game in the style of the Backrooms. You run throug
 
 ## Play
 
-Download `index.html` and open it in Chrome or Edge (Edge has the most natural voice). Or enable GitHub Pages for this repository and play by link.
+Play by the link above, or download `index.html` and open it in Chrome or Edge (Edge has the most natural voice).
 
 Controls: **WASD** to move, **mouse** or **← →** to look, **Shift** to run, **click / F / Space** to shoot, **M** for the minimap, **N** to toggle music, **Esc** for settings.
 
@@ -40,4 +42,4 @@ Controls: **WASD** to move, **mouse** or **← →** to look, **Shift** to run, 
 
 Внутри: 3D-движок на рейкастинге, написанный с нуля на Canvas 2D, процедурные лабиринты, все звуки синтезируются через Web Audio API.
 
-Скачай `index.html` и открой в Chrome или Edge.
+Играть: https://kt1o.github.io/escape-from-alegity/ — или скачай `index.html` и открой в Chrome или Edge.
